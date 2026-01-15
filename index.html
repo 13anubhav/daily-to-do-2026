@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Optimize your days with this ultimate timetable tracker. Track your perfect day from wake-up to sleep, including work, meals, and rest.">
+    <meta name="keywords"
+        content=" timetable, daily tracker, productivity, time management,  routine, perfect day schedule">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Anubhav">
+    <meta name="theme-color" content="#4f46e5">
+    <link rel="canonical" href="https://13anubhav.github.io/daily-to-do-2026/">
+    <title> Perfect Day - Ultimate Tracker</title>
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://13anubhav.github.io/daily-to-do-2026/">
+    <meta property="og:title" content="Perfect Day - Ultimate Tracker">
+    <meta property="og:description"
+        content="Optimize your days with this ultimate timetable tracker. Track your perfect day from wake-up to sleep, including work, meals, and rest.">
+    <meta property="og:image" content="https://13anubhav.github.io/daily-to-do-2026/to-do.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://13anubhav.github.io/daily-to-do-2026/">
+    <meta property="twitter:title" content="Perfect Day - Ultimate Tracker">
+    <meta property="twitter:description"
+        content="Optimize your days with this ultimate timetable tracker. Track your perfect day from wake-up to sleep, including work, meals, and rest.">
+    <meta property="twitter:image" content="https://13anubhav.github.io/daily-to-do-2026/to-do.jpg">
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Perfect Day - Ultimate Tracker",
+      "url": "https://13anubhav.github.io/daily-to-do-2026/",
+      "description": "Optimize your days with this ultimate timetable tracker. Track your perfect day from wake-up to sleep.",
+      "author": {
+        "@type": "Person",
+        "name": "Anubhav",
+        "url": "https://www.linkedin.com/in/anubhav-chaudhary-4bba7918b/"
+      },
+      "image": "https://13anubhav.github.io/daily-to-do-2026/to-do.jpg"
+    }
+    </script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="to-do.jpg">
+    <link rel="shortcut icon" type="image/jpeg" href="to-do.jpg">
+    <link rel="apple-touch-icon" href="to-do.jpg">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="progress-header">
+        <div class="progress-label">
+            <span>Time Progress (7:00 AM - 9:30 PM)</span>
+            <span id="progress-text">0%</span>
+        </div>
+        <div class="progress-track">
+            <div class="progress-fill" id="progress-bar"></div>
+        </div>
+        <div class="time-left-display">
+            <span>Time Left Today:</span>
+            <span id="time-left">00:00:00</span>
+        </div>
+    </div>
+    <div class="container">
+        <header>
+            <p class="intro-text">Your perfect day starts now. Track every moment, celebrate every win.</p>
+            <h1>❄️🌞 PERFECT DAY TIMETABLE</h1>
+            <div class="wake-up-banner">Wake-up: 7:00 AM</div>
+        </header>
+        <main class="timeline">
+            <article class="timeline-item phase-wake" data-start="07:00" data-end="07:10" onclick="toggleCard(this)">
+                <div class="card">
+                    <div class="check-btn"><svg viewBox="0 0 24 24">
+                            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                        </svg></div>
+                    <span class="time-stamp">7:00 – 7:10 AM</span>
+                    <h2 class="card-title">🌅 Wake Up & Hydrate</h2>
+                    <div class="card-content">
+                        <p>Warm water</p>
+                        <p>Sit for 1–2 minutes</p>
+                        <p>No phone</p>
+                    </div>
+                </div>
+            </article>
+            <article class="timeline-item phase-food" data-start="08:05" data-end="08:30" onclick="toggleCard(this)">
+                <div class="card">
+                    <div class="check-btn"><svg viewBox="0 0 24 24">
+                            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                        </svg></div>
+                    <span class="time-stamp">8:05 – 8:30 AM</span>
+                    <h2 class="card-title">☕🍳 Breakfast</h2>
+                    <div class="card-content">
+                        <p>Warm food (poha, eggs, oats)</p>
+                        <p>No phone scrolling</p><span class="note">🧠 Fuel before focus</span>
+                    </div>
+                </div>
+            </article>
+            <article class="timeline-item phase-work" data-start="08:30" data-end="09:30" onclick="toggleCard(this)">
+                <div class="card">
+                    <div class="check-btn"><svg viewBox="0 0 24 24">
+                            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                        </svg></div>
+                    <span class="time-stamp">8:30 – 9:30 AM</span>
+                    <h2 class="card-title">📚 Skill Building</h2>
+                    <div class="card-content">
+                        <ul>
+                            <li>Learning or practice</li>
+                            <li>Single skill only</li>
+                            <li>Notes + implementation</li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+            <article class="timeline-item phase-work" data-start="09:30" data-end="11:00" onclick="toggleCard(this)">
+                <div class="card">
+                    <div class="check-btn"><svg viewBox="0 0 24 24">
+                            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                        </svg></div>
+                    <span class="time-stamp">9:30 – 11:00 AM</span>
+                    <h2 class="card-title">💼 Deep Work Block 1</h2>
+                    <div class="card-content">
+                        <p>Most important task</p>
+                        <p>Phone away</p>
+                        <p>Heater/blanket okay 😄</p>
+                    </div>
+                </div>
+            </article>
+            <article class="timeline-item phase-rest" data-start="11:00" data-end="11:10" onclick="toggleCard(this)">
+                <div class="card">
+                    <div class="check-btn"><svg viewBox="0 0 24 24">
+                            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                        </svg></div>
+                    <span class="time-stamp">11:00 – 11:10 AM</span>
+                    <h2 class="card-title">☕ Short Break</h2>
+                    <div class="card-content">
+                        <p>Warm water / tea</p>
+                        <p>Walk 2–3 minutes</p>
+                    </div>
+                </div>
+            </article>
+            <article class="timeline-item phase-work" data-start="11:10" data-end="12:30" onclick="toggleCard(this)">
+                <div class="card">
+                    <div class="check-btn"><svg viewBox="0 0 24 24">
+                            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                        </svg></div>
+                    <span class="time-stamp">11:10 AM – 12:30 PM</span>
+                    <h2 class="card-title">💼 Deep Work Block 2</h2>
+                    <div class="card-content">
+                        <p>Execution work</p>
+                        <p>Finish priority tasks</p>
+                    </div>
+                </div>
+            </article>
+            <article class="timeline-item phase-wake" data-start="12:30" data-end="12:40" onclick="toggleCard(this)">
+                <div class="card">
+                    <div class="check-btn"><svg viewBox="0 0 24 24">
+                            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                        </svg></div>
+                    <span class="time-stamp">12:30 – 12:40 PM</span>
+                    <h2 class="card-title">🚿 Refresh Break</h2>
+                    <div class="card-content">
+                        <p>Bathroom</p>
+                        <p>Eye rest</p>
+                    </div>
+                </div>
+            </article>
+            <article class="timeline-item phase-food" data-start="12:40" data-end="13:20" onclick="toggleCard(this)">
+                <div class="card">
+                    <div class="check-btn"><svg viewBox="0 0 24 24">
+                            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                        </svg></div>
+                    <span class="time-stamp">12:40 – 1:20 PM</span>
+                    <h2 class="card-title">🍽️ Lunch</h2>
+                    <div class="card-content">
+                        <p>Light, warm meal</p>
+                        <p>Eat slowly</p>
+                        <p>No screens for first 10 min</p>
+                    </div>
+                </div>
+            </article>
+            <article class="timeline-item phase-work" data-start="13:20" data-end="14:30" onclick="toggleCard(this)">
+                <div class="card">
+                    <div class="check-btn"><svg viewBox="0 0 24 24">
+                            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                        </svg></div>
+                    <span class="time-stamp">1:20 – 2:30 PM</span>
+                    <h2 class="card-title">🧠 Light Work / Learning</h2>
+                    <div class="card-content">
+                        <ul>
+                            <li>Emails</li>
+                            <li>Revision</li>
+                            <li>Reading</li>
+                            <li>Planning</li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+            <article class="timeline-item phase-rest" data-start="14:30" data-end="14:45" onclick="toggleCard(this)">
+                <div class="card">
+                    <div class="check-btn"><svg viewBox="0 0 24 24">
+                            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                        </svg></div>
+                    <span class="time-stamp">2:30 – 2:45 PM</span>
+                    <h2 class="card-title">🚶 Walk / Movement</h2>
+                    <div class="card-content">
+                        <p>Short walk</p>
+                        <p>Stretch</p>
+                        <p>Sun exposure if possible</p>
+                    </div>
+                </div>
+            </article>
+            <article class="timeline-item phase-work" data-start="14:45" data-end="16:00" onclick="toggleCard(this)">
+                <div class="card">
+                    <div class="check-btn"><svg viewBox="0 0 24 24">
+                            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                        </svg></div>
+                    <span class="time-stamp">2:45 – 4:00 PM</span>
+                    <h2 class="card-title">💼 Focused Work Block 3</h2>
+                    <div class="card-content">
+                        <p>Secondary tasks</p>
+                        <p>Wrap up work</p>
+                    </div>
+                </div>
+            </article>
+            <article class="timeline-item phase-food" data-start="16:00" data-end="16:20" onclick="toggleCard(this)">
+                <div class="card">
+                    <div class="check-btn"><svg viewBox="0 0 24 24">
+                            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                        </svg></div>
+                    <span class="time-stamp">4:00 – 4:20 PM</span>
+                    <h2 class="card-title">🌿 Tea Break</h2>
+                    <div class="card-content">
+                        <p>Tea / soup</p>
+                        <p>Relax eyes and mind</p>
+                    </div>
+                </div>
+            </article>
+            <article class="timeline-item phase-rest" data-start="16:20" data-end="17:20" onclick="toggleCard(this)">
+                <div class="card">
+                    <div class="check-btn"><svg viewBox="0 0 24 24">
+                            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                        </svg></div>
+                    <span class="time-stamp">4:20 – 5:20 PM</span>
+                    <h2 class="card-title">💪 Workout / Physical Activity</h2>
+                    <div class="card-content">
+                        <p>Gym / home workout / yoga</p>
+                        <p>Keep warm</p>
+                    </div>
+                </div>
+            </article>
+            <article class="timeline-item phase-wake" data-start="17:20" data-end="17:35" onclick="toggleCard(this)">
+                <div class="card">
+                    <div class="check-btn"><svg viewBox="0 0 24 24">
+                            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                        </svg></div>
+                    <span class="time-stamp">5:20 – 5:35 PM</span>
+                    <h2 class="card-title">🚿 Freshen Up</h2>
+                    <div class="card-content">
+                        <p>Bath if needed</p>
+                        <p>Change clothes</p>
+                    </div>
+                </div>
+            </article>
+            <article class="timeline-item phase-food" data-start="17:35" data-end="18:15" onclick="toggleCard(this)">
+                <div class="card">
+                    <div class="check-btn"><svg viewBox="0 0 24 24">
+                            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                        </svg></div>
+                    <span class="time-stamp">5:35 – 6:15 PM</span>
+                    <h2 class="card-title">🍽️ Dinner</h2>
+                    <div class="card-content">
+                        <p>Warm, balanced food</p>
+                        <p>Family time</p>
+                    </div>
+                </div>
+            </article>
+            <article class="timeline-item phase-rest" data-start="18:15" data-end="19:00" onclick="toggleCard(this)">
+                <div class="card">
+                    <div class="check-btn"><svg viewBox="0 0 24 24">
+                            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                        </svg></div>
+                    <span class="time-stamp">6:15 – 7:00 PM</span>
+                    <h2 class="card-title">🌙 Reflection & Growth</h2>
+                    <div class="card-content">
+                        <p><strong>Journal:</strong></p>
+                        <ul>
+                            <li>Wins</li>
+                            <li>Lessons</li>
+                            <li>Light reading</li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+            <article class="timeline-item phase-work" data-start="19:00" data-end="20:00" onclick="toggleCard(this)">
+                <div class="card">
+                    <div class="check-btn"><svg viewBox="0 0 24 24">
+                            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                        </svg></div>
+                    <span class="time-stamp">7:00 – 8:00 PM</span>
+                    <h2 class="card-title">🎨 Creative / Passion Time</h2>
+                    <div class="card-content">
+                        <p>Side project</p>
+                        <p>Writing / building</p>
+                        <p>Content creation</p>
+                    </div>
+                </div>
+            </article>
+            <article class="timeline-item phase-rest" data-start="20:00" data-end="20:45" onclick="toggleCard(this)">
+                <div class="card">
+                    <div class="check-btn"><svg viewBox="0 0 24 24">
+                            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                        </svg></div>
+                    <span class="time-stamp">8:00 – 8:45 PM</span>
+                    <h2 class="card-title">📵 Digital Detox</h2>
+                    <div class="card-content">
+                        <p>No social media</p>
+                        <p>Prepare next day</p>
+                        <p>Stretch lightly</p>
+                    </div>
+                </div>
+            </article>
+            <article class="timeline-item phase-sleep" data-start="21:00" data-end="21:30" onclick="toggleCard(this)">
+                <div class="card">
+                    <div class="check-btn"><svg viewBox="0 0 24 24">
+                            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                        </svg></div>
+                    <span class="time-stamp">9:00 PM</span>
+                    <h2 class="card-title">😴 Sleep Preparation</h2>
+                </div>
+            </article>
+            <article class="timeline-item phase-sleep" data-start="21:30" data-end="21:30" onclick="toggleCard(this)">
+                <div class="card">
+                    <div class="check-btn"><svg viewBox="0 0 24 24">
+                            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                        </svg></div>
+                    <span class="time-stamp">9:30 PM</span>
+                    <h2 class="card-title">😴 Sleep</h2>
+                    <span class="note">🧠 Early sleep = superpower</span>
+                </div>
+            </article>
+        </main>
+        <section class="non-negotiables">
+            <h2>✅ DAILY NON-NEGOTIABLES</h2>
+            <div class="checklist">
+                <div class="check-item" onclick="this.classList.toggle('completed')">
+                    <span class="check-icon">✔</span>
+                    <span>Warm meals</span>
+                </div>
+                <div class="check-item" onclick="this.classList.toggle('completed')">
+                    <span class="check-icon">✔</span>
+                    <span>1 skill session</span>
+                </div>
+                <div class="check-item" onclick="this.classList.toggle('completed')">
+                    <span class="check-icon">✔</span>
+                    <span>1 deep work block</span>
+                </div>
+                <div class="check-item" onclick="this.classList.toggle('completed')">
+                    <span class="check-icon">✔</span>
+                    <span>1 workout</span>
+                </div>
+                <div class="check-item" onclick="this.classList.toggle('completed')">
+                    <span class="check-icon">✔</span>
+                    <span>1 reflection</span>
+                </div>
+            </div>
+        </section>
+        <footer class="app-footer">
+            Created with <span class="heart-beat">❤️</span> by <a
+                href="https://www.linkedin.com/in/anubhav-chaudhary-4bba7918b/" target="_blank"
+                rel="noopener noreferrer">Anubhav</a>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
